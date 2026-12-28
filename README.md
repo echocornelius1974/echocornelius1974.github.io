@@ -1,11 +1,5 @@
-<div align="center">
+# ECHO Portfolio
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Personal cybersecurity portfolio for **Enitan Cornelius Oluwasemilore (ECHO)**, a 200 Level B.Sc. Cybersecurity student at the Federal University of Technology, Akure (FUTA), focused on building practical security tools and exploring AI in security workflows.
 
-  <h1>Built with AI Studio</h2>
-
-  <p>The fastest path from prompt to production with Gemini.</p>
-
-  <a href="https://aistudio.google.com/apps">Start building</a>
-
-</div>
+Built as a static site with React, TypeScript, Vite, and Tailwind CSS, configured for automatic deployment to **GitHub Pages** from the `main` branch.
